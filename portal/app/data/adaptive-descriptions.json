@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "title": "Adaptive & Inclusive Japanese Jujutsu Guidelines",
+    "note": "Dojo-level training and grading adaptations for inclusive Gendai Jujutsu practice. Independent reference."
+  },
+  "pathways": [
+    {
+      "id": "wheelchair_mobility",
+      "title": "Wheelchair & Mobility-Impaired Practitioners",
+      "summary": "Seated grip-breaking, wrist/elbow locks (Kansetsu-waza), off-balancing (Kuzushi), and upper-body self-defence.",
+      "fundamentals": "Practise seated Tai-sabaki (body angling), wrist escapes, and Kuzushi from a locked or supported wheelchair base.",
+      "sparring_conditioning": "Adapt falling/throwing drills to seated partner control, trapping, and controlled Kansetsu-waza."
+    },
+    {
+      "id": "visual_impairment",
+      "title": "Blind & Low-Vision Practitioners",
+      "summary": "Contact-start grab releases, tactile Kuzushi, and verbal cueing for Ukemi.",
+      "fundamentals": "Begin self-defence drills from established wrist/lapel contact; use verbal distance cues before throws.",
+      "sparring_conditioning": "Full participation in Katame-waza, Kansetsu-waza, and close-range grab/choke escapes."
+    },
+    {
+      "id": "hearing_impairment",
+      "title": "Deaf & Hard-of-Hearing Practitioners",
+      "summary": "Visual command signals and clear tap-out protocols for joint locks and strangles.",
+      "fundamentals": "Position with a clear sightline during demonstrations; pair Hajime/Matte calls with crisp hand gestures.",
+      "sparring_conditioning": "Tap firmly on the partner's body or mat; instructors use a light shoulder tap for Matte."
+    },
+    {
+      "id": "neurodivergent",
+      "title": "Neurodivergent & Intellectual-Disability Practitioners",
+      "summary": "Structured 1-to-2 step self-defence chunks and predictable partner drills.",
+      "fundamentals": "Break breakfalls (Ukemi) and wrist releases into clear repeatable steps with consistent mat landmarks.",
+      "sparring_conditioning": "Use pre-arranged partner responses before introducing random-attack drills."
+    }
+  ]
+}
