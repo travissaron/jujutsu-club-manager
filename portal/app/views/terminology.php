@@ -3,14 +3,14 @@
 ?>
 
 <div class="crumbs">
-  <a href="<?= e(url('/')) ?>">Syllabus</a> &nbsp;/&nbsp; Terminology &amp; Referee Rules
+  <a href="<?= e(url('/')) ?>"><?= e(term('nav_curriculum')) ?></a> &nbsp;/&nbsp; Terminology &amp; Commands
 </div>
 
 <div class="mod-head">
-  <div class="eyebrow">Dojo Vocabulary &amp; Competition Rules · 用語集</div>
-  <h1>Japanese Terminology &amp; Referee Signals</h1>
+  <div class="eyebrow"><?= e(term('venue')) ?> Vocabulary &amp; Etiquette · 用語集</div>
+  <h1>Terminology &amp; Commands</h1>
   <p class="lede">
-    Essential Japanese terms, commands, and referee rules required for Senior Kyu and Dan examinations.
+    Essential Japanese terms, commands, and etiquette required for grading examinations.
   </p>
 </div>
 

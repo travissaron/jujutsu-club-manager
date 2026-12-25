@@ -16,14 +16,13 @@ $isOther = ((int)$targetUser['id'] !== (int)$user['id']);
 $qSuffix = $isOther ? '?user_id=' . (int)$targetUser['id'] : '';
 $activityTypes = [
     'Dojo Mat Session',
-    'Randori / Shiai',
-    'Kata Practice',
+    'Randori / Sparring',
+    'Kata &amp; Self-Defence Practice',
     'Weights / Strength & Conditioning',
     'Power & Explosive Conditioning',
     'Running / Cardio / Roadwork',
     'Mobility / Stretching / Recovery',
-    'Cross-Training (BJJ / Wrestling / MMA)',
-    'Grading Seminar / Coaching Clinic',
+    'Grading Seminar / Clinic',
 ];
 
 $lw = $perfSummary['latest_weight'] ?? null;
@@ -41,10 +40,10 @@ $strengthTemplates = $strengthTemplates ?? [];
 
 <div class="crumbs">
   <?php if ($isOther): ?>
-    <a href="<?= e(url('/admin')) ?>">Sensei Portal</a> &nbsp;/&nbsp;
+    <a href="<?= e(url('/admin')) ?>"><?= e(term('nav_instructor_portal')) ?></a> &nbsp;/&nbsp;
     <a href="<?= e(url('/admin/student/' . $targetUser['id'])) ?>"><?= e($targetUser['name']) ?></a> &nbsp;/&nbsp; Training &amp; Performance Log
   <?php else: ?>
-    <a href="<?= e(url('/')) ?>">Syllabus</a> &nbsp;/&nbsp; Training, Strength &amp; Performance Log
+    <a href="<?= e(url('/')) ?>"><?= e(term('nav_curriculum')) ?></a> &nbsp;/&nbsp; Training, Strength &amp; Performance Log
   <?php endif; ?>
 </div>
 
@@ -572,12 +571,12 @@ $strengthTemplates = $strengthTemplates ?? [];
 
         <label>
           Session Title / Focus
-          <input type="text" name="title" id="train-title" required placeholder="e.g. Lower Body Power &amp; Gripping, or Evening Randori" class="input-text">
+          <input type="text" name="title" id="train-title" required placeholder="e.g. Atemi-to-Throw Entries, or Evening Randori" class="input-text">
         </label>
 
         <label>
           Location (Dojo / Club / Gym / Venue)
-          <input type="text" name="location" list="training-locations" placeholder="e.g. <?= e(club_setting('club_location', 'Main Dojo')) ?>, Strength Gym" class="input-text">
+          <input type="text" name="location" list="training-locations" placeholder="e.g. <?= e(club_setting('club_location', term('venue'))) ?>, Strength Gym" class="input-text">
           <datalist id="training-locations">
             <option value="<?= e(club_setting('club_location', club_setting('club_name'))) ?>"></option>
             <option value="State / National Training Centre"></option>
@@ -657,7 +656,7 @@ $strengthTemplates = $strengthTemplates ?? [];
 
         <label>
           Notes (Optional)
-          <textarea name="notes" rows="2" placeholder="e.g. Bar speed felt crisp; 5x3min randori rounds with left grip focus."></textarea>
+          <textarea name="notes" rows="2" placeholder="e.g. Smooth kuzushi; 5x3min randori rounds with joint-lock transitions."></textarea>
         </label>
 
         <button type="submit" class="btn primary">+ Log Session</button>
